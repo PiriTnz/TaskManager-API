@@ -1,0 +1,26 @@
+# .NET build outputs
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+.vs/
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local secrets
+appsettings.Development.json
+secrets.json
+
+# SQL Server LocalDB
+*.mdf
+*.ldf
